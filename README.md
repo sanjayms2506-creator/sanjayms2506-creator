@@ -48,5 +48,16 @@
 - Problem Solving
 
 ---
+## 📊 GitHub Statistics
 
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=sanjayms2506-creator&show_icons=true&theme=tokyonight" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjayms2506-creator&layout=compact&theme=tokyonight" height="180"/>
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=sanjayms2506-creator&theme=tokyonight"/>
+</p>
 ⭐ Thanks for visiting my profile!
