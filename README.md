@@ -16,16 +16,9 @@
 
 ## Technical Skills
 
-- Java
-- Python
-- HTML
-- CSS
-- Spring Boot
-- REST APIs
-- SQL
-- Git
-- GitHub
-- Visual Studio Code
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,python,html,css,spring,mysql,git,github,vscode" />
+</p>
 
 ## Projects
 
