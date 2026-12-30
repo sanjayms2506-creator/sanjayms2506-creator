@@ -55,9 +55,9 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjayms2506-creator&layout=compact&theme=tokyonight" height="180"/>
 </p>
 
-## 🔥 GitHub Streak
+## LeetCode Stats
 
 <p align="center">
-<img src="https://streak-stats.demolab.com/?user=sanjayms2506-creator&theme=tokyonight"/>
+<img src="https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=light&font=Baloo&ext=heatmap" />
 </p>
 ⭐ Thanks for visiting my profile!
