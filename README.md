@@ -58,6 +58,6 @@
 ## LeetCode Stats
 
 <p align="center">
-<img src="https://leetcard.jacoblin.cool/LEETCODE_USERNAME?theme=light&font=Baloo&ext=heatmap" />
+<img src="https://leetcard.jacoblin.cool/sanjay_m25?theme=light&font=Baloo&ext=heatmap" />
 </p>
 ⭐ Thanks for visiting my profile!
