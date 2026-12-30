@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hi, I'm Sanjay M 👋
 
-<!--
-**sanjayms2506-creator/sanjayms2506-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Information Technology Student | Aspiring Full Stack Developer | Tech Enthusiast
 
-Here are some ideas to get you started:
+- 🎓 B.Tech Information Technology Student at K.S.R. College of Engineering.
+- 💻 Interested in Software Development and Web Technologies.
+- 🌱 Currently learning Java, Python, HTML, CSS and Spring Boot.
+- 🤖 Exploring AI-powered applications and Backend Development.
+- 🚀 Building projects to improve my technical and problem-solving skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect With Me
+
+- 📧 Email: sanjayms2506@gmail.com
+- 💼 LinkedIn: https://linkedin.com/in/sanjay-murugesan-041a17291
+- 🐙 GitHub: https://github.com/sanjayms2506-creator
+
+## Technical Skills
+
+- Java
+- Python
+- HTML
+- CSS
+- Spring Boot
+- REST APIs
+- SQL
+- Git
+- GitHub
+- Visual Studio Code
+
+## Projects
+
+### Food Waste Management System
+- Developed a RESTful backend application using Spring Boot.
+- Implemented CRUD operations for food records.
+- Designed API endpoints for efficient food redistribution.
+
+### AI-Powered Web Development
+- Contributed to frontend component development.
+- Designed responsive user interface components.
+- Explored AI integration with modern web technologies.
+
+## Internship
+
+**AZHIZEN – AI Powered Web Development Internship (2025)**
+
+- Completed a 15-day internship.
+- Gained experience in frontend development and responsive UI design.
+
+## Areas of Interest
+
+- Full Stack Development
+- Artificial Intelligence
+- Backend Development
+- Software Engineering
+- Problem Solving
+
+---
+
+⭐ Thanks for visiting my profile!
